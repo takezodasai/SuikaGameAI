@@ -6,10 +6,7 @@ Unityの物理シミュレーションとMCTS、学習済み方策を使って�
 [![Python checks](https://github.com/takezodasai/SuikaGameAI/actions/workflows/python-tests.yml/badge.svg?branch=main)](https://github.com/takezodasai/SuikaGameAI/actions/workflows/python-tests.yml)
 
 実行映像
-
-
-
-
+https://youtu.be/twEAu-zlFsA
 
 ## 実行方法
 
