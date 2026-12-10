@@ -5,6 +5,12 @@ Unityの物理シミュレーションとMCTS、学習済み方策を使って�
 
 [![Python checks](https://github.com/takezodasai/SuikaGameAI/actions/workflows/python-tests.yml/badge.svg?branch=main)](https://github.com/takezodasai/SuikaGameAI/actions/workflows/python-tests.yml)
 
+実行映像
+
+
+
+
+
 ## 実行方法
 
 **Windows 64bit対応。Unity・Pythonのインストールは不要です。**
